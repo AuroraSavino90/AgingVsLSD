@@ -1,5 +1,9 @@
 # AgingVsLSD: analysis pipeline
 
+> **Note (18 December 2026).** The code is being revised to correct discrepancies between
+> the Methods of the paper and the implemented pipeline. An updated version will be released
+> soon; the code used for the published article will remain available (commit e242973).
+
 Code and data to reproduce the analyses of:
 
 > Savino A, Liaci C, Bertani I, Rando S, Camera M, Merlo GR, Avalle L, Poli V, Kalebic N,
